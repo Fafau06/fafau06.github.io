@@ -50,57 +50,57 @@ tags: anime, series, zombie, school-live, season-one
 		</tr>
 		<tr>
 			<th>2</th>
-			<td>It's Proof of the End of a Friendship</td>
+			<td>Memories</td>
 			<td>16 Jul 2015</td>
 		</tr>
 		<tr>
 			<th>3</th>
-			<td>Sorry for Making You My Friend</td>
+			<td>That Time</td>
 			<td>23 Jul 2015</td>
 		</tr>
 		<tr>
 			<th>4</th>
-			<td>This Isn't the Past</td>
+			<td>Outing</td>
 			<td>30 Jul 2015</td>
 		</tr>
 		<tr>
 			<th>5</th>
-			<td>There's No Place for You Here</td>
+			<td>Meeting</td>
 			<td>6 Aug 2015</td>
 		</tr>
 		<tr>
 			<th>6</th>
-			<td>I'll Do Anything</td>
+			<td>Welcome</td>
 			<td>13 Aug 2015</td>
 		</tr>
 		<tr>
 			<th>7</th>
-			<td>I Want to Go Home with You</td>
+			<td>A Letter</td>
 			<td>20 Aug 2015</td>
 		</tr>
 		<tr>
 			<th>8</th>
-			<td>You Definitely Shouldn't Respond</td>
+			<td>Future</td>
 			<td>27 Aug 2015</td>
 		</tr>
 		<tr>
 			<th>9</th>
-			<td>A World with Just Me</td>
+			<td>Holiday</td>
 			<td>3 Sep 2015</td>
 		</tr>
 		<tr>
 			<th>10</th>
-			<td>My Name</td>
+			<td>Rainy Day</td>
 			<td>10 Sep 2015</td>
 		</tr>
 		<tr>
 			<th>11</th>
-			<td>Memory Museum at 3:00 PM</td>
+			<td>Scar</td>
 			<td>17 Sep 2015</td>
 		</tr>
 		<tr>
 			<th>12</th>
-			<td>Why Is This So Unbearable?</td>
+			<td>Graduation</td>
 			<td>24 Sep 2015</td>
 		</tr>
 	</tbody>
@@ -116,20 +116,20 @@ tags: anime, series, zombie, school-live, season-one
 	</thead>
 	<tbody>
 		<tr>
-			<td>Iroha Tamaki<br>(環 いろは)</td>
-			<td>Momo Asakura</td>
+			<td>Yuki Takeya</td>
+			<td>Inori Minase</td>
 		</tr>
 		<tr>
-			<td>Yachiyo Nanami<br>(七海 やちよ)</td>
-			<td>Sora Amamiya</td>
+			<td>Kurumi Ebisuzawa</td>
+			<td>Ari Ozawa</td>
 		</tr>
 		<tr>
-			<td>Tsuruno Yui<br>(由比 鶴乃)</td>
-			<td>Shiina Natsukawa</td>
+			<td>Miki Naoki</td>
+			<td>Rie Takahashi</td>
 		</tr>
 		<tr>
-			<td>Felicia Mitsuki<br>(深月 フェリシア)</td>
-			<td>Ayane Sakura</td>
+			<td>Yuuri Wakasa</td>
+			<td>Mao Ichimichi</td>
 		</tr>
 	</tbody>
 </table>
@@ -144,34 +144,14 @@ tags: anime, series, zombie, school-live, season-one
 	</thead>
 	<tbody>
 		<tr>
-			<th style="text-align: left;">7 Oct 2026</th>
-			<td>1. Have You Heard? That Rumor About the Magical Girls</td>
+			<th style="text-align: left;">1 Dec 2026</th>
+			<td>1. Beginning<br>
+			2. Memories</td>
 		</tr>
 		<tr>
-			<th style="text-align: left;">23 Oct 2026</th>
-			<td>7. I Want to Go Home with You</td>
-		</tr>
-		<tr>
-			<th style="text-align: left;">24 Oct 2026</th>
-			<td>8. You Definitely Shouldn't Respond</td>
-		</tr>
-		<tr>
-			<th style="text-align: left;">26 Oct 2026</th>
-			<td>9. A World with Just Me</td>
-		</tr>
-		<tr>
-			<th style="text-align: left;">29 Oct 2026</th>
-			<td>10. My Name</td>
-		</tr>
-		<tr>
-			<th style="text-align: left;">4 Nov 2026</th>
-			<td>11. Memory Museum at 3:00 PM
-			<br>12. Why Is This So Unbearable?
-			<br>13. A Faint Hope</td>
+			<th style="text-align: left;">2 Dec 2026</th>
+			<td>3. That Time<br>
+			4. Outing</td>
 		</tr>
 	</tbody>
 </table>
-
-## ScreenCaps
-![](/assets/img/capture/magia-ss1.png)
-![](/assets/img/capture/magia-ss2.png)
