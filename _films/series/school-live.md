@@ -13,7 +13,7 @@ dataSource: MALAPI
 url: https://myanimelist.net/anime/24765/Gakkougurashi
 id: 24765
 plot: |-
-  Rumor has it that if a young girl strikes a bargain with a white fairy, it will grant any wish her heart desires. However, in exchange, she will become a magical girl and must put her life on the line to slay fearsome and ferocious witches.
+  Carefree high school senior Yuki Takeya every day looks forward to the School Living Club. Consisting of the president Yuuri Wakasa, the athletic Kurumi Ebisuzawa, the mature Miki Naoki, the supervising teacher Megumi Sakura, and club dog Taroumaru, the club prides itself on making the most of life at school. There is only one rule the club members have to follow: all members must live their entire lives within school grounds.
 studio:
   - Lerche
 episodes: 12
@@ -23,7 +23,7 @@ airedTo: 24 Sep 2015
 watched: false
 dateStarted: 1 Dec 2026
 lastWatched: 4
-comment: pink girl need to lock in more fr
+comment: 
 rating: ★ ★ ★ ★
 tags: anime, series, zombie, school-live, season-one
 ---
@@ -152,6 +152,11 @@ tags: anime, series, zombie, school-live, season-one
 			<th style="text-align: left;">2 Dec 2026</th>
 			<td>3. That Time<br>
 			4. Outing</td>
+		</tr>
+		<tr>
+			<th style="text-align: left;">3 Dec 2026</th>
+			<td>5. Meeting<br>
+			6. Welcome</td>
 		</tr>
 	</tbody>
 </table>
