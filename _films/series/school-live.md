@@ -22,7 +22,7 @@ airedFrom: 9 Jul 2015
 airedTo: 24 Sep 2015
 watched: false
 dateStarted: 1 Dec 2026
-lastWatched: 4
+lastWatched: 6
 comment: 
 rating: ★ ★ ★ ★
 tags: anime, series, zombie, school-live, season-one
