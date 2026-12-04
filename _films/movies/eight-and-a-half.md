@@ -14,7 +14,6 @@ recent: 1
 image: poster/EightHalf.jpg
 letterboxd: https://letterboxd.com/film/8-half/
 imdb: https://www.imdb.com/title/tt0056663/
-comment: how to (not) make a film: behind the scene
 ---
 
 ## Synopsis
