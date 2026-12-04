@@ -22,7 +22,7 @@ airedFrom: 9 Jul 2015
 airedTo: 24 Sep 2015
 watched: false
 dateStarted: 1 Dec 2026
-lastWatched: 6
+lastWatched: 9
 comment: 
 rating: ★ ★ ★ ★
 tags: anime, series, zombie, school-live, season-one
@@ -157,6 +157,12 @@ tags: anime, series, zombie, school-live, season-one
 			<th style="text-align: left;">3 Dec 2026</th>
 			<td>5. Meeting<br>
 			6. Welcome</td>
+		</tr>
+		<tr>
+			<th style="text-align: left;">4 Dec 2026</th>
+			<td>7. A Letter<br>
+			8. Future<br>
+			9. Holiday</td>
 		</tr>
 	</tbody>
 </table>
