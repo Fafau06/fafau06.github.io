@@ -20,11 +20,12 @@ episodes: 12
 image: poster/SchoolLive.jpg
 airedFrom: 9 Jul 2015
 airedTo: 24 Sep 2015
-watched: false
+watched: true
 dateStarted: 1 Dec 2026
-lastWatched: 9
+dateFinished: 5 Dec 2026
+lastWatched: end
 comment: 
-rating: ★ ★ ★ ★
+rating: ★ ★ ★ ★ ★
 tags: anime, series, zombie, school-live, season-one
 ---
 
@@ -163,6 +164,12 @@ tags: anime, series, zombie, school-live, season-one
 			<td>7. A Letter<br>
 			8. Future<br>
 			9. Holiday</td>
+		</tr>
+		<tr>
+			<th style="text-align: left;">5 Dec 2026</th>
+			<td>10. Rainy Day<br>
+			11. Scar<br>
+			12. Graduation</td>
 		</tr>
 	</tbody>
 </table>
