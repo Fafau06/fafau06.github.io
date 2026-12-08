@@ -107,8 +107,12 @@ tags: anime, series, mahou-shoujo, magia-record, season-three, final-season
 			<th style="text-align: left;">25 Nov 2026</th>
 			<td>2. All the Girls Disappearing</td>
 		</tr>
+		<tr>
+			<th style="text-align: left;">7 Dec 2026</th>
+			<td>3. How Long Do We Continue Being Magical Girls?</td>
+		</tr>
 	</tbody>
 </table>
 
 ## ScreenCaps
-![](/assets/img/capture/magia-ss3.png)
+![](/assets/img/capture/magia-s3-ss1.png)
