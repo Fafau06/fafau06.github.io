@@ -3,7 +3,7 @@ layout: film-item
 slug: magia-record-puella-magi-madoka-magica-side-story-final-season
 review:
 recent: 1
-status: "Watching"
+status: "Watched"
 type: series
 title: マギアレコード 魔法少女まどか☆マギカ外伝 Final SEASON -浅き夢の暁-
 romajiTitle: "Magia Record: Mahou Shoujo Madoka☆Magica Gaiden Final Season - Asaki Yume no Akatsuki"
@@ -21,7 +21,8 @@ image: poster/MagiaRecordS3.jpg
 airedFrom: 3 Apr 2022
 watched: true
 dateStarted: 24 Nov 2026
-lastWatched: 2
+dateFinished: 11 Dec 2026
+lastWatched: end
 tags: anime, series, mahou-shoujo, magia-record, season-three, final-season
 ---
 
@@ -110,6 +111,10 @@ tags: anime, series, mahou-shoujo, magia-record, season-three, final-season
 		<tr>
 			<th style="text-align: left;">7 Dec 2026</th>
 			<td>3. How Long Do We Continue Being Magical Girls?</td>
+		</tr>
+		<tr>
+			<th style="text-align: left;">11 Dec 2026</th>
+			<td>4. No One Knows Our Record</td>
 		</tr>
 	</tbody>
 </table>
