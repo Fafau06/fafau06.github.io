@@ -60,62 +60,62 @@ tags:
 	<tbody>
 		<tr>
 			<th>1</th>
-			<td>As If I Met Her in My Dream...</td>
+			<td>Episode 1</td>
 			<td>11 Apr 2026</td>
 		</tr>
 		<tr>
 			<th>2</th>
-			<td>That Would Be Truly Wonderful</td>
+			<td>Episode 2</td>
 			<td>18 Apr 2026</td>
 		</tr>
 		<tr>
 			<th>3</th>
-			<td>I'm Not Afraid of Anything Anymore</td>
+			<td>Episode 3</td>
 			<td>25 Apr 2026</td>
 		</tr>
 		<tr>
 			<th>4</th>
-			<td>Miracles and Magic Are Real</td>
+			<td>Episode 4</td>
 			<td>2 May 2026</td>
 		</tr>
 		<tr>
 			<th>5</th>
-			<td>There's No Way I'll Ever Regret It</td>
+			<td>Episode 5</td>
 			<td>8 May 2026</td>
 		</tr>
 		<tr>
 			<th>6</th>
-			<td>This Just Can't Be Right</td>
+			<td>Episode 6</td>
 			<td>16 May 2026</td>
 		</tr>
 		<tr>
 			<th>7</th>
-			<td>Can You Face Your True Feelings</td>
+			<td>Episode 7</td>
 			<td>23 May 2026</td>
 		</tr>
 		<tr>
 			<th>8</th>
-			<td>I Was Stupid, So Stupid</td>
+			<td>Episode 8</td>
 			<td>30 May 2026</td>
 		</tr>
 		<tr>
 			<th>9</th>
-			<td>I'd Never Allow That To Happen</td>
+			<td>Episode 9</td>
 			<td>6 Jun 2026</td>
 		</tr>
 		<tr>
 			<th>10</th>
-			<td>I Won't Rely ON Anyone Anymore</td>
+			<td>Episode 10</td>
 			<td>13 Jun 2026</td>
 		</tr>
 		<tr>
 			<th>11</th>
-			<td>The Only Thing I Have Left To Guide Me</td>
+			<td>Episode 11</td>
 			<td>20 Jun 2026</td>
 		</tr>
 		<tr>
 			<th>12</th>
-			<td>My Very Best Friend</td>
+			<td>Episode 12</td>
 			<td>27 Jun 2026</td>
 		</tr>
 	</tbody>
@@ -164,7 +164,11 @@ tags:
 	<tbody>
 		<tr>
 			<th style="text-align: left;">17 Dec 2026</th>
-			<td>1. As If I Met Her in My Dream...</td>
+			<td>1. Episode 1</td>
+		</tr>
+		<tr>
+			<th style="text-align: left;">22 Dec 2026</th>
+			<td>2. Episode 2</td>
 		</tr>
 	</tbody>
 </table>
