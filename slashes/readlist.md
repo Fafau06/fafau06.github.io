@@ -200,7 +200,6 @@ I know it's going to take more than a lifetime to get through this but I want to
 
 #### Osamu Dazai
 - No Longer Human
-- Schoolgirl
 - The Setting Sun
 - The Final Years
 
@@ -408,6 +407,17 @@ I know it's going to take more than a lifetime to get through this but I want to
 - The Fall of Hyperion
 - Endymion
 - The Rise of Endymion
+
+#### Culture
+- Consider Phlebas
+- The Player of Games
+- Use of Weapons
+- Excession
+- Inversions
+- Look to Windward
+- Matter
+- Surface Detail
+- The Hydrogen Sonata
 
 #### Mars Trilogy
 - Red Mars
