@@ -172,13 +172,18 @@ tags:
 		</tr>
 		<tr>
 			<th style="text-align: left;">22 Dec 2026</th>
-			<td>3. me . Episode 3<br>
+			<td>3. Episode 3<br>
 			4. Episode 4</td>
 		</tr>
 		<tr>
 			<th style="text-align: left;">26 Dec 2026</th>
-			<td>5. me . Episode 5<br>
+			<td>5. Episode 5<br>
 			6. Episode 6</td>
+		</tr>
+		<tr>
+			<th style="text-align: left;">27 Dec 2026</th>
+			<td>7. Episode 7<br>
+			8. Episode 8</td>
 		</tr>
 	</tbody>
 </table>
