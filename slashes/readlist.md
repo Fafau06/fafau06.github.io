@@ -479,6 +479,10 @@ I know it's going to take more than a lifetime to get through this but I want to
 - The World of Perception
 - The World as Will and Representation
 - Modern French Philosophy
+- The Sociological Imagination
+- The Presentation of Self In Everday Life
+- A Social Critique of the Judgment of Taste
+- The Social Construction of Reality
 
 #### Plato
 - The Republic
